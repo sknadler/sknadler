@@ -42,6 +42,7 @@ As my final project for MATH 138 (Mathematical Probability and Statistics II) in
 - [Model Selection for Logistic Regression: Airbnb Superhost Classification](https://github.com/sknadler/airbnb-superhost-classification)
 
 ### ®️ R Projects
+- A Look at In-Season Trends for Fielding Independent Pitching (in-progress)
 - Multireader Multicase Statistical Analysis for Binary Outcome Observer Studies on Correlated Images in MRI
 - Non-Target Analysis for the Identification of Photochemical Degradation Products
 - [Identifying Patient Features Predictive of Emergency Department Use](https://github.com/sknadler/math-138-harmony-healthcare) (with Harmony Healthcare Long Island)
