@@ -1,4 +1,4 @@
-# 👋🏻 Hi! I'm Samantha Nadler (she/her)!
+# 👋🏻 Hi! I'm Samantha Nadler!
 ### 👩🏻‍💻 Senior at Hofstra University studying Computer Science and Mathematics <br> 🏟️ Aspiring Sports Data Scientist
 Welcome to my portfolio! Here I will share some awesome projects in data analysis, data visualization, and machine learning!
 
