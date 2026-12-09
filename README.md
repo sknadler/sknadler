@@ -1,5 +1,5 @@
 # 👋🏻 Hi! I'm Samantha Nadler!
-### 👩🏻‍💻 Senior at Hofstra University studying Computer Science and Mathematics <br> 🏟️ Aspiring Sports Data Scientist
+### 👩🏻‍💻 B.S. Computer Science and Mathematics '27 | M.S. Data Science '28 at Hofstra University <br> 🏟️ Aspiring Sports Data Scientist
 
 Welcome to my portfolio! I build statistical models, machine learning pipelines, and data visualizations to solve complex, real-world problems with focuses in both sports analytics and biostatistics.
 
