@@ -3,7 +3,7 @@
 
 Welcome to my portfolio! I build statistical models, machine learning pipelines, and data visualizations to solve complex, real-world problems with focuses in both sports analytics and biostatistics.
 
-I've been interested in data science since my senior year of high school, after I declared a "double major" in computer science and mathematics (it's really a singular academic program that behaves like a double major). I'm always teaching myself new skills in data science to build on my foundational knowledge from the [Break Through Tech AI Program](https://www.breakthroughtech.org/), which I participated in during the 2024-2025 school year.
+I've been interested in data science since my senior year of high school, after I declared a double major in computer science and mathematics. I'm always teaching myself new skills in data science to build on my foundational knowledge from the [Break Through Tech AI Program](https://www.breakthroughtech.org/), which I participated in during the 2024-2025 school year.
 
 ## 🛠️ Skill Set
 - **Languages:** Python, R, SQL | Java, JavaScript, HTML/CSS | English (native), Spanish (working proficiency)
@@ -16,7 +16,7 @@ I've been interested in data science since my senior year of high school, after 
 ### 🧢 [Modeling MLB Pitcher Stamina using Game-Level Stuff Data](https://github.com/sknadler/mlb-pitcher-stamina)
 **Tech Stack:** Python (`NumPy`, `Pandas`, `Matplotlib`, `PyBaseball`, `Scikit-learn`) | Jupyter Notebook
 
-A decades-long trend for MLB pitchers is that they are averaging fewer pitches and innings per game started. In a sport where pitchers were celebrated for pitching a complete nine-inning game, a steady decline in innings pitched has left starting pitchers averaging around 5.0 innings pitched per game started in 2024, which has dropped an inning from eight years prior. This project considers in-game averages, ranges and decays of pitch mix, pitch speed, spin rate and pitch break from each pitch type used in a game fit on a 10-fold LASSO regression cross-validation to model the log transform pitches thrown; its $R^2$ is .768 and its root mean square error is .1395. The top 15 and bottom 15 coefficients from the LASSO model give supple evidence that in order to maximize the number of pitches thrown, part of the optimal solution is that a pitcher should maximize batters faced while maintaining a consistent release speed.
+A decades-long trend for MLB pitchers is that they are averaging fewer pitches and innings per game started. In a sport where pitchers were celebrated for pitching a complete nine-inning game, a steady decline in innings pitched has left starting pitchers averaging around 5.0 innings pitched per game started in 2024, which has dropped an inning from eight years prior. This project considers in-game averages, ranges and decays of pitch mix, pitch speed, spin rate and pitch break from each pitch type used in a game fit on a 10-fold LASSO regression cross-validation to model the log transform pitches thrown; its $R^2$ is .768 and its root mean square error is .1395. The top 15 and bottom 15 coefficients from the LASSO model provide clear evidence that in order to maximize the number of pitches thrown, part of the optimal solution is that a pitcher should maximize batters faced while maintaining a consistent release speed.
 
 ### ⚾ [Does the Home Run Derby Affect a Batter's Swing?](https://github.com/sknadler/hrd-analysis)
 **Tech Stack:** Python (`NumPy`, `Pandas`, `Matplotlib`, `SciPy`, `PyBaseball`) | Jupyter Notebook
