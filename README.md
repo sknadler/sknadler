@@ -51,7 +51,7 @@ As my final project for MATH 138 (Mathematical Probability and Statistics II) in
 ## Contact Me!
 - 📧 Email: [nadler.2004@gmail.com](mailto:nadler.2004@gmail.com)
 - 🔗 LinkedIn: [linkedin.com/in/sknadler](https://www.linkedin.com/in/sknadler)
-- 📄 Check out my resume [here](https://drive.google.com/file/d/1I-tmRuoM6tMrO3NFTUzJo5DMiQqmKRD7/view?usp=sharing)!
+- 📄 Check out my resume [here](https://drive.google.com/file/d/1iCaHxMNmdGydrlP008TWUm9bK22TYwAH/view?usp=sharing)!
 
 <!---
 samanthanadler/samanthanadler is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
