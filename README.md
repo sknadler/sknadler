@@ -35,7 +35,6 @@ As my final project for MATH 138 (Mathematical Probability and Statistics II) in
 - [Modeling MLB Pitcher Stamina using Game-Level Stuff Data](https://github.com/sknadler/mlb-pitcher-stamina)
 - [Multilabel Classification for Movie Genres](https://github.com/sknadler/movie-classification)
 - [Does the Home Run Derby Affect a Batter's Swing?](https://github.com/sknadler/hrd-analysis)
-- Critical Vulnerabilities in Machine Learning Classifiers Susceptible to Adversarial Doppelganger Attacks (***private research***)
 - [Analyzing Player Performance of MLB Silver Slugger Award Finalists](https://github.com/sknadler/batting-trends-in-silver-sluggers)
 - [Predicting Auto Claims Severity](https://github.com/Allstate1A-BTT/Allstate1A-Studio-Project) (***with Allstate***)
 - [Understanding U.S. Wage Gaps with Python Machine Learning Models](https://github.com/sknadler/income-prediction)
@@ -43,10 +42,13 @@ As my final project for MATH 138 (Mathematical Probability and Statistics II) in
 
 ### ®️ R Projects
 - A Look at In-Season Trends for Fielding Independent Pitching (***in-progress***)
-- Multireader Multicase Statistical Analysis for Binary Outcome Observer Studies on Correlated Images in MRI (***private research***)
-- Non-Target Analysis for the Identification of Photochemical Degradation Products (***private research***)
 - [Identifying Patient Features Predictive of Emergency Department Use](https://github.com/sknadler/math-138-harmony-healthcare) (***with Harmony Healthcare Long Island***)
 - [Understanding Perception of VR Technology in the Classroom](https://github.com/sknadler/vr-usage-in-education)
+
+### 🖥️ Select Research Projects
+- Multireader Multicase Statistical Analysis for Binary Outcome Observer Studies on Correlated Images in MRI (***Hofstra MoMI***)
+- Non-Target Analysis for the Identification of Photochemical Degradation Products (***Hofstra IURC***)
+- Critical Vulnerabilities in Machine Learning Classifiers Susceptible to Adversarial Doppelganger Attacks (***Hofstra ASPiRe***)
 
 ## Contact Me!
 - 📧 Email: [nadler.2004@gmail.com](mailto:nadler.2004@gmail.com)
